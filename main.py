@@ -218,7 +218,9 @@ async def wait_topup_and_credit(user_id: int, payment_id: str, amount: float):
 
 
 def create_pro_payment(user_id: int):
-    return create_payment(user_id, PRO_MONTHLY_RUB, f"Подписка PRO для пользователя {user_id}")
+    """Create a payment for the monthly PRO subscription."""
+    amount = f"{PRO_MONTHLY_RUB:.2f}"
+    return create_payment(user_id, amount, f"Подписка PRO для пользователя {user_id}")
 
 
 def check_payment(payment_id: str):
