@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'router.dart';
+import 'theme.dart';
+
+class App extends ConsumerWidget {
+  const App({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final router = buildRouter();
+    return MaterialApp.router(
+      title: 'LegitCheck',
+      debugShowCheckedModeBanner: false,
+      theme: buildTheme(),
+      routerConfig: router,
+    );
+  }
+}
