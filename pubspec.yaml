@@ -63,28 +63,7 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   assets:
-    - assets/express.png
-    - assets/start_prov.png
-    - assets/find_brend.png
-    - assets/yeezy.png
-    - assets/nike.png
-    - assets/newbalance.png
-    - assets/stoneisland.png
-    - assets/eye.png
-    - assets/supreme.png
-    - assets/palmangels.png
-    - assets/nb.png
-    - assets/balenciaga.png
-    - assets/dior.png
-    - assets/louisvuitton.png
-    - assets/our_garanties.png
-    - assets/how_me_work.png
-    - assets/how_check.png
-    - assets/full_finance.png
-    - assets/balenciaga_track.png
-    - assets/success_icon.png
-    - assets/home.png
-    - assets/verdicts.png
+    - assets/
 
 
   # The following line ensures that the Material Icons font is

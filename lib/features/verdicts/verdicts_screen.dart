@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/widgets/app_header.dart';
 import '../../core/widgets/bottom_nav.dart';
 import '../../app/theme.dart';
+import 'package:flutter/services.dart';
 
 /// Экран ввода кода вердикта (порт verdicts.html).
 class VerdictsScreen extends StatefulWidget {

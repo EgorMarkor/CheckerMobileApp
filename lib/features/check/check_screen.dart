@@ -14,7 +14,12 @@ import '../../core/widgets/progress_bar.dart';
 
 /// Мастер «Проверки» — порт check.html
 class CheckScreen extends StatefulWidget {
-  const CheckScreen({super.key});
+  const CheckScreen({
+    super.key,
+    this.initialBrand,
+  });
+
+  final String? initialBrand;
 
   @override
   State<CheckScreen> createState() => _CheckScreenState();

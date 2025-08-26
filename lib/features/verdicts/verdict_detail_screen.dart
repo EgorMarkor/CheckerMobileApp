@@ -3,6 +3,8 @@ import 'package:photo_view/photo_view_gallery.dart';
 import '../../core/widgets/app_header.dart';
 import '../../core/widgets/bottom_nav.dart';
 import '../../core/widgets/gradient_card.dart';
+import 'package:photo_view/photo_view.dart';
+
 
 /// Детальная страница вердикта (порт verdict.html)
 /// Ожидает 5-символьный код вердикта через роут параметр.

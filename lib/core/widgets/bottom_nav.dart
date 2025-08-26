@@ -9,7 +9,7 @@ class BottomNav extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final location = GoRouter.of(context).location;
+    final location = GoRouterState.of(context).uri.toString();
 
     Color labelColor(bool active) => active ? Colors.white : const Color(0xFFB0B6C0);
 

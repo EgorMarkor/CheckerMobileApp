@@ -15,6 +15,9 @@ import '../../core/widgets/gradient_card.dart';
 /// - фильтры заказов (Все / В обработке / Требует действия / Завершено)
 /// - сетка карточек вердиктов
 /// - ссылки: Пользовательское соглашение / Политика конфиденциальности
+
+enum _Filter { all, processing, todo, finished }
+
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
 
